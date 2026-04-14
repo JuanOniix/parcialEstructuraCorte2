@@ -1,3 +1,4 @@
+
 # 📚 Proyecto: Pila y Cola en JavaScript
 
 Este proyecto muestra la implementación básica de dos estructuras de datos:
@@ -66,8 +67,10 @@ Ejemplo:
 ### 📌 Pila
 
 ![Pila](https://via.placeholder.com/600x300?text=Pila+en+Funcionamiento)
+<img width="1874" height="378" alt="Screenshot 2026-04-13 192103" src="https://github.com/user-attachments/assets/a7eae880-332a-4364-a86b-174bee342ee8" />
 
 ### 📌 Cola
+<img width="920" height="301" alt="Screenshot 2026-04-11 085335" src="https://github.com/user-attachments/assets/2f263d59-4040-4418-83e8-fa7266a1128e" />
 
 ![Cola](https://via.placeholder.com/600x300?text=Cola+en+Funcionamiento)
 
